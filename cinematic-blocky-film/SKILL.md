@@ -285,3 +285,9 @@ kids/reused-content monetisation risk.
 - Prestige: YouTube full film first, IG vertical parts as funnel.
 - Hook in first 2 seconds everywhere; burned synced captions
   everywhere; multi-voice everywhere story allows.
+
+## Benchmark fixes (v2.1)
+- Anti-patterns: never 12fps preview, never PPT/keyframe zoom, never flat pose swaps, never copy characters/dialogue, never fake measured timestamps, never deliver without motion proof.
+- Self-test eval: 10s scene must pass: hook line 1, 30fps, close-up 40%, caption sync, look gate, contact sheet, one-button PC bat. Score each gate pass/fail in report.
+- Examples: Hindi horror rule/mimic, blocky rule/exception, prestige suffering/reversal — one worked beat table per category in templates/.
+- Tools: Blender 5.2, ffmpeg, Faceless renderer, yt-dlp for reference analysis; state versions and fallback if missing.
