@@ -370,3 +370,22 @@ Original code shipped with the skill; no other skill's code bundled.
   sheet. Windows: `templates/RENDER-PREVIEW.bat` one-button version.
 - Parenting trap: set `matrix_parent_inverse` after parenting or parts
   double-offset and vanish from frame (found in v2.2 test).
+
+## Test findings (v2.0.1, 10s Hindi horror excerpt, 2026-12-30)
+
+- Category format wins over Format section: Hindi horror/blocky/low-poly
+  are vertical-native masters; 16:9 master is prestige-only.
+- Preview recipe (Faceless engine, CPU VM): set `FILM_BROWSER` to the
+  bundled chrome-headless-shell, render `--w 180 --spp 4` for a 30fps
+  fluid preview (measured ~6.5s/frame SwiftShader; renders resume from
+  kept frames). Upscale preview to 360x640 for viewing; state native res.
+- Captions: burn Devanagari captions in post (ASS + ffmpeg subtitles),
+  do not rely on an in-scene caption plane — camera moves can crop it.
+  Scare word red, 2-4 words/card, ~72% height.
+- Look-gate failures found in test: child face cropped at frame edge in
+  close shots, ghost face hair-covered (by design, but check readability).
+  Fix by reframing close-ups with head fully inside safe area before render;
+  check first/mid/last stills BEFORE the full frame render, not after.
+- Multi-voice fallback: if only one TTS voice exists, label it partial,
+  pitch-shift entity line, and keep user listen-gate open — do not claim
+  multi-voice pass.
