@@ -1,1 +1,104 @@
-# cinematic-blocky-film
+# Cinematic Blocky Film
+
+Created by Imran.
+
+A skill for AI agents (Claude and compatible agent-skill systems) that makes
+**prestige cinematic blocky films** — film-first dialogue episodes with
+blocky avatars, motivated lighting, VFX scale, multi-voice acting and a
+colour-grade gate, mastered in 16:9 and cut into vertical parts for
+Shorts/Reels.
+
+This is for the weekly prestige episode, not daily volume shorts. Think
+villain-origin, dark-fantasy and emotional blocky films where the feeling
+matters more than the upload count.
+
+> Original stories only. Study why reference channels feel good; never copy
+> their rules, characters, names, dialogue or designs.
+
+## Features
+
+- **Film-first format** — 16:9 1920×1080 master, vertical cut-down parts
+- **9 approval gates** — titles, story, script, voice, cast, storyboard,
+  project, render, QA. Nothing renders before you approve it
+- **Opposite-turn story rule** — start low, hope, rollercoaster, ending as
+  the emotional opposite of the opening
+- **Cast & face bible** — consistent characters, expression sets,
+  talk-mouth sync (template included)
+- **Motivated lighting** — every light has a visible source; haze, depth
+  of field, motion blur, contact shadows
+- **Camera grammar** — low-angle scale shots, held emotional shots,
+  cuts on the word
+- **VFX scale** — monster/serpent silhouettes, instanced crowds,
+  red-sky eclipse, deterministic particles
+- **Audio-first multi-voice workflow** — animate to the real voice file,
+  sentence captions, sound-design targets
+- **Five grade looks + look gate** — brightness/shadow/saturation checks
+  before delivery (checklist included)
+- **Motion-proof QA** — previews are real animation, never stills with
+  zoom; storyboard/contact-sheet review
+- **One-studio PC workflow** — double-click render buttons, no terminal
+  typing for the creator
+
+## Install
+
+### Claude / agent skills
+
+Copy the `cinematic-blocky-film/` folder into your skills directory, e.g.:
+
+- Claude Code: `~/.claude/skills/cinematic-blocky-film/`
+- Other agent systems: your custom-skills folder
+
+Then start a session and say something like:
+
+> Make a cinematic blocky film — give me 10 title ideas first.
+
+The skill stops at every gate and waits for your approval.
+
+### What you need on your PC
+
+- **Blender** (free, 4.2+; 5.x recommended) — rendering
+- **A GPU** — any modern gaming GPU works; renders run locally
+- **Edge or Chrome** set to High performance graphics — browser-based steps
+- **ffmpeg** — encoding, captions, grade finishing
+- Optional: **ElevenLabs** (or another voice provider) for multi-voice
+  acting; free TTS works as a fallback
+- Optional: **DaVinci Resolve** (free) for final grade/sound
+
+## Workflow
+
+1. **Titles** — 10 ideas, you pick one
+2. **Story check** — opposite-turn test before writing
+3. **Script** — dialogue scenes with pauses, not a narration list
+4. **Voice** — record/generate first; animation follows real timing
+5. **Cast bible** — characters, faces, expressions locked
+6. **Beat table + storyboard** — every shot planned and approved
+7. **Project build** — sets, rigs, VFX, lighting
+8. **Render** — preview first (real motion), then master on your GPU
+9. **QA + grade gate** — frames inspected, look checked, lessons saved
+
+Templates for the cast bible and beat table are in
+`cinematic-blocky-film/templates/`; the look-gate checklist is in
+`cinematic-blocky-film/references/`.
+
+## Credits & inspiration
+
+This skill's methods were informed by studying these projects (concepts
+only — no code or text from them is included in this repo):
+
+- [cinematicanimation](https://github.com/aaksa/cinematicanimation) —
+  cinematic blocky films in Blender, look gate
+- [robloxanimax](https://github.com/aaksa/robloxanimax) — narrated
+  cinematic Roblox films, live faces
+- [snx-style-skills](https://github.com/Stupi9/snx-style-skills) —
+  measured viral blocky-short method, camera grammar
+- [beta-version-blox-studio](https://github.com/BetaVersionHQ/beta-version-blox-studio) —
+  script-to-short pipeline
+- blocky-3d-story-video — approval gates, cast sheets, storyboard QA
+- faceless-film-maker — cinematic lighting, single-studio workflow
+
+Please check those projects out and support their authors.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Use it, fork it, make films with it,
+including monetised ones. Attribution appreciated.

@@ -1,0 +1,20 @@
+# Render outputs
+exports/
+frames/
+preview/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Dependencies / caches
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
