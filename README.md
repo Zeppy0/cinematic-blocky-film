@@ -1,6 +1,6 @@
 # Cinematic Blocky Film
 
-Created by Imran.
+Created by Imran. **Version 2.0**
 
 A skill for AI agents (Claude and compatible agent-skill systems) that makes
 **prestige cinematic blocky films** — film-first dialogue episodes with
@@ -102,3 +102,19 @@ Please check those projects out and support their authors.
 
 MIT — see [LICENSE](LICENSE). Use it, fork it, make films with it,
 including monetised ones. Attribution appreciated.
+
+## Changelog
+
+### v2.0 — 2026-12-30
+- Added category playbooks from cross-platform analysis of top public
+  accounts: Hindi horror, blocky In This Town, prestige cinematic,
+  low-poly serial, satisfying loops — beat-% templates, narration
+  wpm budgets, caption rules, hook rules, series/monetisation system
+- 30 fps master spec, preview minimum 24 fps, motion-blur rule
+- Acting numbers at 30 fps (anticipation, holds, lag, walk cycles)
+  and character proportion locks in templates
+- Platform cuts: one master, three lengths (IG / YouTube / TikTok)
+
+### v1.0 — 2026-12-29
+- Initial release: prestige film pipeline, 9 gates, cast/face bible,
+  motivated lighting, VFX scale, grade look gate

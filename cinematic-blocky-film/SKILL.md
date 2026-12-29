@@ -31,7 +31,7 @@ names, dialogue, designs or episode structure beat-for-beat. Study
 - GV Viral Roblox Shorts (reference only): audio-first timing —
   animate to the real voice file, never guessed timing.
 - cinematicanimation / robloxanimax / snx-style-skills /
-  beta-version-blox-studio: check your installed skills folder at
+  beta-version-blox-studio: check `~/workspace/custom-skills/` at
   session start; if installed, borrow their look-gate, camera and
   face methods and note what was used. If absent, proceed without.
 
@@ -165,24 +165,123 @@ shots; never ship a failed gate silently.
   timing vs voice, loudness, exact frame count, vertical reframing.
 - Score honestly, write lessons into the studio lessons file.
 
-## PC workflow
+## PC workflow (user's machine)
 
 - One studio folder; films live inside it, e.g.
-  `<studio>\films\<film>\`
+  `C:\Users\mdiho\Downloads\faceless-film-maker\films\<film>\`
   for Faceless-engine films, or the blocky studio equivalent.
   Never scatter standalone installs when the studio can host it.
-- Blender (free) + a GPU-accelerated browser (Edge/Chrome, High performance) + ffmpeg.
+- Blender (free) + Edge on RTX 3050 (High performance) + ffmpeg.
 - **Double-click `.bat` buttons only. No PowerShell typing.**
   `1-PREVIEW.bat`, `2-RENDER-MASTER.bat`, `3-CUT-VERTICAL-PARTS.bat`.
   Warn: blue "protected your PC" → More info → Run anyway.
   Use `npm.cmd`, never `npm.ps1`. Renders resume; re-run continues.
 - Agent previews here are reduced (CPU, no GPU): state res/fps
-  honestly; full quality renders on the user's GPU.
+  honestly; full quality renders on the RTX 3050.
 
 ## Honest gaps to state every time
 
 Agent cannot hear audio; preview res/fps ≠ master; creature/crowd
 scale may be silhouette/particle tricks; voice quality depends on
-provider; render time on the user's GPU is an estimate until measured.
+provider; render time on RTX 3050 is an estimate until measured.
 Never claim a reference channel's exact tools or look was matched
 without frame-level comparison.
+
+---
+
+# v2.0 — Category Playbooks (measured format engines)
+
+Added from cross-platform analysis of top public accounts (YouTube /
+Instagram / TikTok, Dec 2026). Numbers are format mechanics only —
+never copy stories, characters, dialogue, voices or designs.
+Universal: hook/rule in first 2s · new picture every 1–3.5s ·
+burned synced captions · multi-voice > flat TTS · twist at 55–80% ·
+CTA is a serial question / comment keyword, never generic ·
+daily template + weekly prestige · Shorts/Reels are discovery,
+money = long-form, compilations, brand deals, IP.
+
+## Render spec (all categories)
+
+- **Master 30 fps constant** (1080×1920 vertical or 1920×1080 film),
+  motion blur / sub-frame accumulation ON — half the "fluid" feel.
+- Preview minimum 24 fps at reduced resolution. **Never deliver a
+  12 fps preview as "the animation"** — it reads as broken.
+- No linear interpolation on character/camera moves; ease in-out min.
+- Acting numbers at 30 fps: anticipation 4–8f · quick gesture
+  8–15f · dread lean 30–60f · fear hold 15–30f with tremble ·
+  hair/cloth lag 2–6f · blink every 2–4s · eyes lead head by 3–5f ·
+  walk 24–32f/cycle, no foot slide.
+- Proportions: child ~4 heads, adult ~6, ghost/entity ~7 (too tall
+  reads wrong). True 3D rigged cast, locked cast bible.
+
+## 1. Hindi horror (100–140s reel, ~190 words)
+
+Title = [Place] + [Entity] + Part N. Hook options: rule-first
+(elder's prohibition), impossible-count (N people, N+1 shadows),
+mimic voice (familiar voice, wrong place). Beats: rule+normal
+0–15% · sound anomaly 15–35% (sound before sight) · wrongness
+35–55% · follow gate ~55% · rule broken 60–80% · false safety
+80–90% · morning-after evidence twist 90–100% + comment question.
+Narration 105–120 wpm, pause-heavy, first-person; entity voice =
+pitch-shifted elder. Devanagari captions 2–4 words/card, change
+every 1.8–2.8s, lower-third ~72% height, scare word red sparingly.
+35–50 shots, 2.5–3.5s avg, 40% close-ups, ghost reveal held 2–3s
+face ≥60% frame height. Locked camera for mimic moments; push-in
+3–6%/shot on dread. Sting only on reveal; silence before twist.
+Series: daily parts → YouTube compilation → podcast/IP endgame.
+Never claim invented stories are "sacchi kahani" (true story).
+
+## 2. Blocky "In This Town" (60–76s short / 2:00–2:51 long)
+
+Rule stated 0:00, exception by 0:02, proof + 3 examples (3rd
+absurd), dated turn 26–35%, **twist 64–66%**, consequence +
+callback sting, hard cut. Rule must be filmable in one shot
+(worn/held/counted). Narration: 207 wpm short (~260 words/75s),
+244 wpm long (~585 words/2:30); sentences ≤8 words; one shot per
+sentence (~1.3–2.5s). One lowercase word caption, centre frame,
+white/black outline; punch word yellow, danger red. One deadpan
+voice reads all dialogue; reusable mascot + 3–5 sets re-angled.
+Series: winners → Part 2 → 5-part arc → fullscreen
+Movie/compilation (mid-rolls/session time is the money, not
+Shorts RPM). In-video CTA rare; put it in bio/description.
+
+## 3. Prestige cinematic (16:9 master → vertical parts)
+
+Rule 0–3% (≤12 words, widest shot) · want 3–15% · humiliation
+15–30% · cost montage 30–55% · false rescue/cliff 55–65% ·
+power reveal 65–80% · moral reversal 80–92% · serial question
+92–100%. Suffering >50% of runtime so payoff feels earned.
+Dialogue 110–140 wpm, narration ≤25% of lines, 4–6 voices cast
+once and reused, reaction pauses 0.4–0.8s. Sentence captions
+≤7 words/line, lower-third. Shot length 3–5s dialogue, 1.5–2.5s
+climax, one held 6–8s shot per episode. Original score motif,
+ducked under dialogue, silence before the turn, no trend audio.
+Cadence: 1 film/week max, parts 48–72h apart. Funnel: Part 1 →
+Part 2 → full film → season compilation → merch → sponsors.
+
+## 4. Low-poly serial fantasy (140–152s episode)
+
+Stat hook line 1, quest 3–15%, fail 15–45%, level-up 45–70%,
+reversal 70–92%, cliffhanger 92–100%. Persistent LEVEL/HP/stat
+UI; every episode changes a countable number. Narration
+150–170 wpm. Cast/set reuse is the economics; compounding canon
+and game-menu first frame. Standalone variant: claim → 3
+mechanisms → body payoff → meme stop, 165–190 wpm, yellow
+captions + giant stat gags.
+
+## 5. Satisfying loops (6–13s)
+
+Already moving frame 1, escalation inside the loop, exact state-A
+reset at 90–100%, invisible seam **including audio**, payoff the
+viewer waits for. No captions, no CTA, 0 wpm. Material/lighting
+is the hook. Few perfect uploads beat daily filler. Watch
+kids/reused-content monetisation risk.
+
+## Platform cuts (one master, three lengths)
+
+- Hindi horror: Instagram + YouTube (TikTok blocked in India —
+  skip). IG 100–130s Devanagari; YT keyword Hindi title, punchier.
+- English blocky: TikTok 60–75s · YouTube 2:00–2:30 · IG parts.
+- Prestige: YouTube full film first, IG vertical parts as funnel.
+- Hook in first 2 seconds everywhere; burned synced captions
+  everywhere; multi-voice everywhere story allows.

@@ -18,3 +18,9 @@ Inspect first/mid/last + action frames at full size. All must pass:
 
 Fail = fix shot, re-render, re-check. Report failures honestly;
 never ship a failed gate silently.
+- [ ] 30 fps master (preview ≥24 fps) + motion blur/sub-frame ON
+- [ ] Hook/rule visible+spoken in first 2s; first frame = poster
+- [ ] New picture every 1–3.5s; twist inside category % window
+- [ ] Captions match category rule (Devanagari 2–4w / one-word /
+      sentence ≤7w / none for loops), synced, above platform UI
+- [ ] Acting numbers checked: anticipation, holds, lag, no foot slide
