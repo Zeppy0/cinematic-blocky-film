@@ -1,6 +1,6 @@
 # Cinematic Blocky Film
 
-Created by Imran. **Version 2.0**
+Created by Imran. **Version 2.2**
 
 A skill for AI agents (Claude and compatible agent-skill systems) that makes
 **prestige cinematic blocky films** — film-first dialogue episodes with
@@ -118,3 +118,19 @@ including monetised ones. Attribution appreciated.
 ### v1.0 — 2026-12-29
 - Initial release: prestige film pipeline, 9 gates, cast/face bible,
   motivated lighting, VFX scale, grade look gate
+
+### v2.1 — 2026-12-30
+- Test-scene addendum from a measured 10s Hindi-horror end-to-end test:
+  gate scaling for excerpts, ffmpeg .ass caption burn-in (in-scene
+  caption planes anchored off-frame), CPU preview render economics
+  (benchmark first, never parallel-render on SwiftShader, ghost noise
+  floor at low spp), no-face-kit acting fallback, two-pass loudnorm
+  to -16 LUFS
+- Look gate: numeric brightness/caption/motion-proof checks
+
+## Changelog
+- v2.2: runnable Blender builder scripts (`scripts/build_cast.py`,
+  `build_room.py`, `animate_beat.py`, `render_preview.py`) + Windows
+  one-button template; tested headless (90 frames, 30 fps).
+- v2.1: benchmark fixes, test-scene addendum.
+- v2.0: five category playbooks, 30 fps spec, acting numbers.

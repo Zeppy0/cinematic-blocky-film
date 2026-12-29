@@ -291,3 +291,82 @@ kids/reused-content monetisation risk.
 - Self-test eval: 10s scene must pass: hook line 1, 30fps, close-up 40%, caption sync, look gate, contact sheet, one-button PC bat. Score each gate pass/fail in report.
 - Examples: Hindi horror rule/mimic, blocky rule/exception, prestige suffering/reversal — one worked beat table per category in templates/.
 - Tools: Blender 5.2, ffmpeg, Faceless renderer, yt-dlp for reference analysis; state versions and fallback if missing.
+
+---
+
+# v2.1 — Test-scene & preview addendum (measured 2026-12-30)
+
+From a 10s end-to-end test (Hindi horror excerpt: mimic call → answer →
+ghost lean, Faceless kit, CPU SwiftShader preview).
+
+## Scaling the gates to a test/excerpt
+- A 10s test still writes premise, story check, script, cast bible and
+  beat table — but score hook/rule gates against the *excerpt*: a
+  mid-episode beat may imply wrongness without restating the rule.
+  Mark that PARTIAL, never silently PASS. User-approval gates become
+  "approval not sought — test scope" in the docs.
+- Twist % is measured inside the test length (reveal at 6.4/10s = 64%
+  passed the 55–80% window even though the full-episode template
+  percentages do not apply).
+
+## Captions: burn them in ffmpeg, not in-scene
+- In-scene caption planes (camera-parented) anchored off-frame in
+  testing: pill cropped bottom-right, absent in 3 of 4 shots.
+  Reliable path: render clean, burn an .ass file with ffmpeg
+  (`subtitles=` filter), Devanagari font verified via `fc-list`,
+  PlayRes = preview size, alignment bottom-centre, MarginV ≈ 25% of
+  height for the ~72–75% lower-third, bold white + dark outline,
+  scare word red via inline colour override. Re-check placement on
+  extracted frames, not just the .ass timings.
+- One-word caption is allowed for a single-word answer ("माँ?") —
+  note it as a deliberate exception to the 2–4 word card rule.
+
+## CPU preview render economics (SwiftShader, no GPU)
+- Benchmark one still first (res + spp), then commit: measured
+  ~1.0 s/picture at 270×480 spp4, ~1.4 s at spp8 (uncontended).
+- **Never parallel-render segments on CPU**: 3 concurrent browsers
+  thrashed memory and slowed to ~17 s/picture. One process, frames
+  cache/resume, beats parallel every time here. Check for other
+  renders already running on the machine before starting.
+- Stochastic ghost/fresnel cloth reads dotted/noisy at spp ≤ 8.
+  Judge ghost *silhouette and lean* at preview spp; judge texture
+  only at master spp (36) on GPU. Say so in the report.
+- 180×320 spp4 is an acceptable fluid-motion preview (30 fps,
+  sub-frame accumulation on); 270×480 spp4–6 when the machine is free.
+
+## Faces when the kit has none
+- Some kits (Faceless human) have no face decals, blink or talk
+  mouths. Do not fake the cast-bible face set: mark it NOT
+  IMPLEMENTED, and carry acting with posture, gaze/head turns,
+  tremble, cover-mouth gestures and hair-over-face for entities.
+  Gate 5 is then PARTIAL, with the gap named.
+
+## Voices and loudness, concretely
+- Single-voice narration performing all parts fails the multi-voice
+  rule even when audio-first timing is perfect: mark gate 4 PARTIAL.
+  Remediation: re-record or pitch-shift the entity lines separately.
+- Measure, then two-pass loudnorm to ≈ −16 LUFS / TP ≤ −1 dBTP:
+  first pass `loudnorm=print_format=json` on the voice+bed mix,
+  second pass with the measured values. A raw voice excerpt measured
+  −24.6 LUFS — never assume the source is near target. Bed ducks
+  ~12 dB under dialogue; sting sits on the reveal word.
+
+# v2.2 — Runnable Blender builders (scripts/)
+
+Original code shipped with the skill; no other skill's code bundled.
+
+- `scripts/build_cast.py` — blocky child (4 heads) / adult (6) / ghost
+  (7, long hair, dress cone, hollow eyes), pivot limbs for FK acting,
+  face features on -Y. `build_cast()` returns part dicts.
+- `scripts/build_room.py` — night interior: bed, ajar door, moon
+  window, lamp practical, shelf/picture, motivated lights, dark world.
+- `scripts/animate_beat.py` — 30 fps horror beat: anticipation 4-8f,
+  dread lean 30-60f, fear hold + tremble, cover-mouth gesture, mother
+  reach, lamp flicker, camera push ~5%, motion blur. Run:
+  `blender --background --python scripts/animate_beat.py -- --out DIR --frames 90`
+  Engine: EEVEE on GPU PC; `CBF_ENGINE=CYCLES` headless VM fallback
+  (slow, stills/short tests); Workbench needs EGL.
+- `scripts/render_preview.py` — ffmpeg PNG sequence -> MP4 + contact
+  sheet. Windows: `templates/RENDER-PREVIEW.bat` one-button version.
+- Parenting trap: set `matrix_parent_inverse` after parenting or parts
+  double-offset and vanish from frame (found in v2.2 test).

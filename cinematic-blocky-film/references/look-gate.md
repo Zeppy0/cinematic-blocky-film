@@ -24,3 +24,11 @@ never ship a failed gate silently.
 - [ ] Captions match category rule (Devanagari 2–4w / one-word /
       sentence ≤7w / none for loops), synced, above platform UI
 - [ ] Acting numbers checked: anticipation, holds, lag, no foot slide
+- [ ] Numeric brightness: `signalstats` YAVG per shot — faces not
+      crushed (raise expo/ambient and re-render if a face shot reads
+      as silhouette only); caption pill fully in-frame on extracted
+      frames (burned .ass, ~72–75% height)
+- [ ] Preview honesty: res/spp stated; ghost/fresnel noise at
+      spp ≤ 8 judged on silhouette only, texture at master spp
+- [ ] Motion proof numeric: mean abs frame-diff 0.5s apart > 0 in
+      every shot (ffmpeg blend=difference + signalstats), not eyeball only
