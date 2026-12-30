@@ -1,6 +1,6 @@
 # Cinematic Blocky Film
 
-Created by Imran. **Version 2.2**
+Created by Imran. **Version 2.3**
 
 A skill for AI agents (Claude and compatible agent-skill systems) that makes
 **prestige cinematic blocky films** — film-first dialogue episodes with
@@ -129,6 +129,12 @@ including monetised ones. Attribution appreciated.
 - Look gate: numeric brightness/caption/motion-proof checks
 
 ## Changelog
+- v2.3 (2026-12-30): toolchain + licence rules from installing the
+  owner's tool list — WhisperX word-timed Hindi captions, Chatterbox
+  Hindi voice (MIT), Fish Speech / AudioCraft non-commercial ban for
+  monetised films, MoviePy assembly, HyperFrames captions/cards,
+  Manim inserts, ComfyUI + Wan2.2 AI clips, Blender MCP smoke-tested
+  (localhost only, telemetry off, free core only).
 - v2.2: runnable Blender builder scripts (`scripts/build_cast.py`,
   `build_room.py`, `animate_beat.py`, `render_preview.py`) + Windows
   one-button template; tested headless (90 frames, 30 fps).

@@ -389,3 +389,37 @@ Original code shipped with the skill; no other skill's code bundled.
 - Multi-voice fallback: if only one TTS voice exists, label it partial,
   pitch-shift entity line, and keep user listen-gate open — do not claim
   multi-voice pass.
+
+# v2.3 — Toolchain + licence rules (2026-12-30)
+
+Learned installing Imran's tool list; original notes, no copied text.
+
+- **Word-timed Hindi captions:** WhisperX (BSD code, MIT weights)
+  on the RTX 3050 PC — `large-v3-turbo`, int8_float16, batch 4;
+  Hindi wav2vec2 aligner gives true word timestamps. Feed timings
+  into the ASS burn-in path above. Not in the CPU VM.
+- **Hindi voice:** Chatterbox (MIT code + MIT weights, Hindi
+  finetune, ~3GB, fits 6GB VRAM) is the commercial-safe clone/
+  narrator option. Project retired Aug 2026 — pin version, expect
+  no updates. User listen-gate still applies.
+- **Licence red flags — never in monetised films:** Fish Speech
+  weights (non-commercial community/research licence; small models
+  have no Hindi anyway) and AudioCraft/MusicGen weights
+  (CC-BY-NC). Draft/temp audio only, replaced before upload.
+- **Assembly:** MoviePy 2.2.1 (MIT) for scripted stitching/voice/
+  music layout; raw ffmpeg for final encode. MoviePy TextClip
+  needs an explicit font path — pass a Devanagari font for Hindi.
+- **Captions/cards:** HyperFrames (Apache 2.0, HTML→MP4,
+  deterministic) for kinetic captions, hooks, end cards,
+  compilations; scenes stay Faceless/Blender. Ignore its
+  telemetry/Studio upsell paths.
+- **Explainer inserts:** Manim 0.22.1 (MIT, VM venv) for rule
+  text/shape/energy graphics; avoid MathTex (no LaTeX here).
+- **AI video inserts:** ComfyUI + Wan2.2 TI2V-5B GGUF on PC
+  (544×960, 3–5s, minutes/clip on 6GB) for silent clips;
+  dialogue/sound added in edit. One PC zip, numbered buttons.
+- **Blender MCP** (ahujasid/mcp-for-blender 2.7.1, GPL-3.0): owner
+  approved and smoke-tested 2026-12-30 in Blender 5.2.2 (xvfb GUI,
+  localhost:9876 only, telemetry disabled) — scene read, object
+  created via MCP, EEVEE still rendered. Free core only, no premium;
+  generation/asset tools need separate approval + licence check.
