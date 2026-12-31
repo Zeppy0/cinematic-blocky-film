@@ -1,6 +1,6 @@
 # Cinematic Blocky Film
 
-Created by Imran. **Version 2.3**
+Created by Imran. **Version 2.4**
 
 A skill for AI agents (Claude and compatible agent-skill systems) that makes
 **prestige cinematic blocky films** — film-first dialogue episodes with
@@ -129,6 +129,11 @@ including monetised ones. Attribution appreciated.
 - Look gate: numeric brightness/caption/motion-proof checks
 
 ## Changelog
+- v2.4 (2026-12-31): aura short variant (~35s vertical) — calm hero
+  vs loud authority contrast, five-beat loop structure, layered
+  reveal (light → drawn flash frame → escalation ladder), ~2s
+  pre-hit silence, cold-grey world / warm payoff palette, one
+  location many cameras, fix-by-time-range re-renders, cover rule.
 - v2.3 (2026-12-30): toolchain + licence rules from installing the
   owner's tool list — WhisperX word-timed Hindi captions, Chatterbox
   Hindi voice (MIT), Fish Speech / AudioCraft non-commercial ban for

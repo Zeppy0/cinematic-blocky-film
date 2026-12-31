@@ -423,3 +423,44 @@ Learned installing Imran's tool list; original notes, no copied text.
   localhost:9876 only, telemetry disabled) — scene read, object
   created via MCP, EEVEE still rendered. Free core only, no premium;
   generation/asset tools need separate approval + licence check.
+
+# v2.4 — Aura short variant (2026-12-31)
+
+From reviewing a public tutorial on the "aura" sub-format of blocky
+town shorts; mechanics only, original wording, no copied script,
+characters or prompts. This is a third blocky length beside the
+60-76s town short and the prestige episode: a ~35s vertical power
+moment. Use when the payoff is one huge beat, not a story arc.
+
+- **Contrast casting:** a quiet, unbothered hero against a loud,
+  oversized authority figure (ruler, giant, army). The hero's calm
+  is the engine — if the hero shouts back, it collapses into an
+  ordinary fight and the moment dies. Give the hero one small
+  signature prop/habit and the antagonist everything the hero lacks
+  (size, armour, entourage, volume).
+- **Five beats only:** rule → provocation → quiet warning → the
+  moment → calm reset. The ending line should rhyme back into the
+  opening line so the short loops without a visible seam; test by
+  watching it twice back-to-back before delivery.
+- **Layer the moment, never one effect:** build the reveal in
+  stacked layers — ground/rim light first, a 2-4 frame drawn flash
+  frame (flat ink-style, contrasting palette), shockwave/debris,
+  then an escalation ladder where each beat out-scales the last
+  (room → street → sky → celestial). Cause, then consequence,
+  each layer readable on its own still.
+- **Silence is a layer:** cut music (and most ambience) for ~2s
+  before the hit, nobody moves, then bring the beat back exactly
+  on the impact frame. Code-generated music at a slow heavy tempo
+  (~80-90 BPM) is enough; never lift audio from a reference short.
+- **Cold world, warm payoff:** keep the town desaturated grey-blue
+  so the warm aura light is the only saturated thing in frame.
+  Toy proportions with realistic cloth texture (visible knit/weave)
+  is the look contrast that sells scale.
+- **One location, many cameras:** ~25-30 shots in ~35s, mostly one
+  set re-angled (far, low, extreme close). Voices first, word
+  timings drive mouths and cuts, as in the main pipeline.
+- **Fix by time range:** review notes name a second-range and the
+  change; re-render only that range at identical settings, keep
+  everything else untouched. Captions few words at a time, big.
+- **Cover:** one large character, 2-3 words, palette matches the
+  aura colour. First frame doubles as the cover.
